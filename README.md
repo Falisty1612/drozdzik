@@ -4,9 +4,7 @@
 
 Program na Windows do nauki teorii muzyki i kształcenia słuchu, od pierwszych nut po harmonię jazzową. Po polsku, bez konta, bez reklam i bez internetu.
 
-**[Pobierz DrozDzik](https://github.com/Falisty1612/drozdzik/releases/latest)**: na otwartej stronie kliknij `DrozDzik-instalator.exe` (około 4 MB).
-
-> Repozytorium jest prywatne. Pobieranie działa po zalogowaniu na GitHubie, tylko dla zaproszonych osób.
+**[Pobierz DrozDzik](https://github.com/Falisty1612/drozdzik/releases/latest/download/DrozDzik-instalator.exe)** (około 4 MB, Windows 10 i 11). Konto na GitHubie nie jest potrzebne.
 
 ![Menu programu](zrzuty/menu.png)
 
@@ -27,12 +25,11 @@ Program na Windows do nauki teorii muzyki i kształcenia słuchu, od pierwszych 
 
 Potrzebny jest komputer z Windows 10 lub 11 (64-bit). Na telefonie ani na Macu program nie zadziała.
 
-1. Zaloguj się na GitHubie na konto, które dostało zaproszenie.
-2. Otwórz [stronę z instalatorem](https://github.com/Falisty1612/drozdzik/releases/latest) i kliknij `DrozDzik-instalator.exe`.
-3. Otwórz pobrany plik. Zwykle jest w folderze **Pobrane**.
-4. Windows może pokazać okno **„System Windows ochronił ten komputer”**. Pojawia się, bo instalator nie ma płatnego podpisu cyfrowego. Jeśli plik pochodzi z tej strony, kliknij **Więcej informacji**, a potem **Uruchom mimo to**.
-5. Przeczytaj warunki, zaakceptuj je i klikaj **Dalej** aż do końca.
-6. Program znajdziesz w menu Start pod nazwą **DrozDzik**.
+1. Kliknij [Pobierz DrozDzik](https://github.com/Falisty1612/drozdzik/releases/latest/download/DrozDzik-instalator.exe).
+2. Otwórz pobrany plik `DrozDzik-instalator.exe`. Zwykle jest w folderze **Pobrane**. Jeśli przeglądarka ostrzega przed plikiem, wybierz **Zachowaj**.
+3. Windows może pokazać okno **„System Windows ochronił ten komputer”**. Pojawia się, bo instalator nie ma płatnego podpisu cyfrowego. Jeśli plik pochodzi z tej strony, kliknij **Więcej informacji**, a potem **Uruchom mimo to**.
+4. Przeczytaj warunki, zaakceptuj je i klikaj **Dalej** aż do końca.
+5. Program znajdziesz w menu Start pod nazwą **DrozDzik**.
 
 Program działa bez internetu. Sam instalator może go potrzebować, jeśli w systemie brakuje składnika Microsoft Edge WebView2. Wtedy pobierze go od Microsoftu.
 
