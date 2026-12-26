@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Wersja | 1.2.1 |
+| Wersja | 1.2.2 |
 | System | Windows 10 i 11, 64-bit |
 | Budowa | Tauri 2 (Rust), React 18, TypeScript, Vite |
 | Nuty | VexFlow |
@@ -20,6 +20,6 @@ Program został stworzony przy wsparciu Claude Code. Wszelkie materiały graficz
 
 SHA-256 pliku `DrozDzik-instalator.exe`:
 
-`b494fa17e7c9d2d9ceeb73a383d7414a09ee0cba68707d2548028ddaed332569`
+`9a26017f96d3e0336a7dd95e953ec10a2fccc92fd9b0dba622cc166ecb4b7b52`
 
 Sprawdzenie w PowerShell: `Get-FileHash .\DrozDzik-instalator.exe`
