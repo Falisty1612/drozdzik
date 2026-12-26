@@ -2,7 +2,7 @@
 
 # DrozDzik
 
-Program na Windows do nauki teorii muzyki i kształcenia słuchu, od pierwszych nut po harmonię jazzową. Po polsku, bez konta, bez reklam i bez internetu.
+Program na Windows do nauki teorii muzyki i kształcenia słuchu, od pierwszych nut po harmonię klasyczną i jazzową. Po polsku, bez konta, bez reklam i bez internetu.
 
 **[Pobierz DrozDzik](https://github.com/Falisty1612/drozdzik/releases/latest/download/DrozDzik-instalator.exe)** (około 4 MB, Windows 10 i 11). Konto na GitHubie nie jest potrzebne.
 
@@ -10,7 +10,9 @@ Program na Windows do nauki teorii muzyki i kształcenia słuchu, od pierwszych 
 
 ## Co jest w środku
 
-- **Kurs:** 95 rozdziałów na trzech poziomach i 261 ćwiczeń, z nutami i dźwiękiem fortepianu.
+- **Kurs:** 115 rozdziałów i 308 ćwiczeń, z nutami i dźwiękiem fortepianu.
+- **Dwie ścieżki:** wspólne podstawy, a potem jazz, klasyka albo jedno i drugie.
+- **Słownik:** każde pojęcie krótko i dokładniej, z odnośnikiem do lekcji.
 - **Trening słuchu:** interwały, akordy, skale i dyktanda.
 - **Wystukiwanie rytmów:** także polirytmia 3 na 2 i 4 na 3.
 - **Egzaminy próbne i powtórki:** program pamięta, co sprawia trudność, i do tego wraca.
@@ -33,11 +35,17 @@ Potrzebny jest komputer z Windows 10 lub 11 (64-bit). Na telefonie ani na Macu p
 
 Program działa bez internetu. Sam instalator może go potrzebować, jeśli w systemie brakuje składnika Microsoft Edge WebView2. Wtedy pobierze go od Microsoftu.
 
+## Jak zaktualizować
+
+1. Zamknij DrozDzika.
+2. Pobierz [najnowszy instalator](https://github.com/Falisty1612/drozdzik/releases/latest/download/DrozDzik-instalator.exe) i uruchom go. Starej wersji **nie trzeba odinstalowywać**.
+3. Otwórz program. Postępy i ustawienia zostają na miejscu.
+
+Postępy leżą w innym folderze niż program, więc instalacja ich nie rusza. Jeśli instalator zapyta o starszą wersję i usuwanie danych aplikacji, **nie zaznaczaj usuwania danych**. Dla spokoju możesz wcześniej zrobić kopię: Ustawienia → „Zapisz kopię do pliku”.
+
 ## Częste pytania
 
 **Jak przenieść postępy na inny komputer?** Na starym: Ustawienia → „Zapisz kopię do pliku”. Na nowym: Ustawienia → „Wczytaj kopię”.
-
-**Jak zaktualizować?** Pobierz nowy instalator i uruchom go. Postępy zostają.
 
 **Jak odinstalować?** Ustawienia Windows → Aplikacje → DrozDzik → Odinstaluj.
 
