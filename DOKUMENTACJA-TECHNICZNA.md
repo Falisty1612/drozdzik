@@ -2,7 +2,7 @@
 
 | | |
 |---|---|
-| Wersja | 1.2.3 |
+| Wersja | 1.3.0 |
 | System | Windows 10 i 11, 64-bit |
 | Budowa | Tauri 2 (Rust), React 18, TypeScript, Vite |
 | Nuty | VexFlow |
@@ -11,6 +11,7 @@
 | Instalacja | dla bieżącego użytkownika, bez uprawnień administratora, w `%LOCALAPPDATA%\DrozDzik` |
 | Dane użytkownika | `%LOCALAPPDATA%\pl.drozdzik.nauka` i kopie zapisane przez użytkownika |
 | Sieć | program nie łączy się z internetem |
+| Kody | podpis ECDSA P-256, sprawdzany lokalnie |
 
 ## Jak powstał program
 
@@ -20,6 +21,6 @@ Program został stworzony przy wsparciu Claude Code. Wszelkie materiały graficz
 
 SHA-256 pliku `DrozDzik-instalator.exe`:
 
-`f4166da5c9b9e084035ce0f43c5b73e9961f93e6020e437efef79a13275c77ff`
+`4f7ec4421d034e762beb1614bb4a10d55a281bb051d49926bfbeebd96bed0c96`
 
 Sprawdzenie w PowerShell: `Get-FileHash .\DrozDzik-instalator.exe`

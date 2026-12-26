@@ -24,6 +24,12 @@ Program na Windows do nauki teorii muzyki i kształcenia słuchu, od pierwszych 
 | **Mapa kursu** | **Ciemny motyw** |
 | ![Mapa kursu](zrzuty/kurs.png) | ![Menu w ciemnym motywie](zrzuty/menu-ciemne.png) |
 
+## Co jest za darmo
+
+**Pierwsze 5 lekcji** z ćwiczeniami i testem, a do tego słownik i ściąga.
+
+**Całą resztę** (130 rozdziałów, dyktanda, trening słuchu i egzaminy) otwiera kod od właściciela programu. W programie wejdź w Ustawienia → „Kod do pełnej wersji”, skopiuj numer komputera i wyślij go właścicielowi po zapłaceniu. Kod, który dostaniesz, wklejasz raz i działa na tym jednym komputerze. Działa bez internetu i zostaje po aktualizacji.
+
 ## Jak zainstalować
 
 Potrzebny jest komputer z Windows 10 lub 11 (64-bit). Na telefonie ani na Macu program nie zadziała.
@@ -48,6 +54,8 @@ Postępy leżą w innym folderze niż program, więc instalacja ich nie rusza. J
 
 **Jak przenieść postępy na inny komputer?** Na starym: Ustawienia → „Zapisz kopię do pliku”. Na nowym: Ustawienia → „Wczytaj kopię”.
 
+**Mam nowy komputer. Czy potrzebuję nowego kodu?** Tak, bo kod pasuje do jednego komputera. Wyślij właścicielowi numer nowego. Tak samo może być po ponownej instalacji Windowsa. Postępy przeniesiesz kopią.
+
 **Jak odinstalować?** Ustawienia Windows → Aplikacje → DrozDzik → Odinstaluj.
 
 **Czy program coś o mnie wysyła?** Nie. Postępy zapisują się tylko na Twoim komputerze.
@@ -56,6 +64,6 @@ Postępy leżą w innym folderze niż program, więc instalacja ich nie rusza. J
 
 **© 2026 Falisty1612. Wszelkie prawa zastrzeżone.**
 
-Program można bezpłatnie używać do własnej nauki. Bez pisemnej zgody właściciela nie wolno go kopiować, rozpowszechniać, przerabiać, odtwarzać, sprzedawać ani podawać się za jego autora. Pełne warunki: [PRAWA-AUTORSKIE.md](PRAWA-AUTORSKIE.md).
+Pierwsze 5 lekcji jest bezpłatnych, resztę otwiera kod dla jednego komputera. Program służy do własnej nauki. Bez pisemnej zgody właściciela nie wolno go kopiować, rozpowszechniać, przerabiać, odtwarzać, sprzedawać ani podawać się za jego autora. Pełne warunki: [PRAWA-AUTORSKIE.md](PRAWA-AUTORSKIE.md).
 
 Dźwięk fortepianu: Salamander Grand Piano, Alexander Holm, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), próbki zapisane jako MP3. Pozostałe składniki innych autorów: [LICENCJE-SKLADNIKOW.txt](LICENCJE-SKLADNIKOW.txt).
