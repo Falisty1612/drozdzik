@@ -10,12 +10,13 @@ Program na Windows do nauki teorii muzyki i kształcenia słuchu, od pierwszych 
 
 ## Co jest w środku
 
-- **Kurs:** 115 rozdziałów i 308 ćwiczeń, z nutami i dźwiękiem fortepianu.
-- **Dwie ścieżki:** wspólne podstawy, a potem jazz, klasyka albo jedno i drugie.
+- **Kurs:** 135 rozdziałów i 358 ćwiczeń, z nutami i dźwiękiem fortepianu.
+- **Dwie ścieżki:** wspólne podstawy, a potem jazz, klasyka albo jedno i drugie, po trzy poziomy.
 - **Słownik:** każde pojęcie krótko i dokładniej, z odnośnikiem do lekcji.
 - **Trening słuchu:** interwały, akordy, skale i dyktanda.
 - **Wystukiwanie rytmów:** także polirytmia 3 na 2 i 4 na 3.
-- **Egzaminy próbne i powtórki:** program pamięta, co sprawia trudność, i do tego wraca.
+- **Egzaminy:** po każdym poziomie egzamin z każdego rozdziału. Na końcu widać, co już umiesz, a do czego wrócić.
+- **Powtórki:** program pamięta, co sprawia trudność, i do tego wraca.
 
 | Lekcja | Dyktando |
 |---|---|
