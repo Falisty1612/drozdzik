@@ -10,7 +10,7 @@ Program DrozDzik jako całość oraz jego części: kod, teksty lekcji, ćwiczen
 
 ## 2. Co wolno
 
-- Pobrać instalator udostępniony przez Właściciela i używać programu do własnej nauki. Pierwsze 5 lekcji oraz próba słuchu i rytmu są bezpłatne. Pozostałą część otwiera kod otrzymany od Właściciela.
+- Pobrać instalator udostępniony przez Właściciela i używać programu do własnej nauki. Pierwsze 5 lekcji kursu, 3 pierwsze lekcje ścieżki „Gram piosenki” oraz próba słuchu i rytmu są bezpłatne. Pozostałą część otwiera kod otrzymany od Właściciela.
 - Używać kodu na komputerze, dla którego powstał. Kod zawiera numer tego komputera oraz imię albo pseudonim kupującego. Po zmianie komputera można poprosić Właściciela o nowy kod.
 - Zainstalować program na swoich komputerach i robić kopie własnych postępów.
 

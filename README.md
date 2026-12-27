@@ -36,9 +36,9 @@ Program na Windows do nauki teorii muzyki i kształcenia słuchu, od pierwszych 
 
 ## Co jest za darmo
 
-**Pierwsze 5 lekcji** z ćwiczeniami i testem, próba słuchu i rytmu, sesja dnia, słownik i ściąga.
+**Pierwsze 5 lekcji** kursu z ćwiczeniami i testem, **3 pierwsze lekcje „Gram piosenki”**, próba słuchu i rytmu, sesja dnia, słownik i ściąga.
 
-**Całą resztę** (150 rozdziałów, w tym ścieżkę „Gram piosenki”, dyktanda, trening słuchu i egzaminy) otwiera kod od właściciela programu. W programie wejdź w Ustawienia → „Kod do pełnej wersji”, skopiuj numer komputera i wyślij go właścicielowi po zapłaceniu. Kod, który dostaniesz, wklejasz raz i działa na tym jednym komputerze. Działa bez internetu i zostaje po aktualizacji.
+**Całą resztę** (147 rozdziałów, dyktanda, trening słuchu i egzaminy) otwiera kod od właściciela programu. W programie wejdź w Ustawienia → „Kod do pełnej wersji”, skopiuj numer komputera i wyślij go właścicielowi po zapłaceniu. Kod, który dostaniesz, wklejasz raz i działa na tym jednym komputerze. Działa bez internetu i zostaje po aktualizacji.
 
 ## Jak zainstalować
 
@@ -76,6 +76,6 @@ Postępy leżą w innym folderze niż program, więc instalacja ich nie rusza. J
 
 **© 2026 Falisty1612. Wszelkie prawa zastrzeżone.**
 
-Pierwsze 5 lekcji oraz próba słuchu i rytmu są bezpłatne, resztę otwiera kod dla jednego komputera. Program służy do własnej nauki. Bez pisemnej zgody właściciela nie wolno go kopiować, rozpowszechniać, przerabiać, odtwarzać, sprzedawać ani podawać się za jego autora. Pełne warunki: [PRAWA-AUTORSKIE.md](PRAWA-AUTORSKIE.md).
+Pierwsze 5 lekcji kursu, 3 pierwsze lekcje „Gram piosenki” oraz próba słuchu i rytmu są bezpłatne, resztę otwiera kod dla jednego komputera. Program służy do własnej nauki. Bez pisemnej zgody właściciela nie wolno go kopiować, rozpowszechniać, przerabiać, odtwarzać, sprzedawać ani podawać się za jego autora. Pełne warunki: [PRAWA-AUTORSKIE.md](PRAWA-AUTORSKIE.md).
 
 Dźwięk fortepianu: Salamander Grand Piano, Alexander Holm, [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/), próbki zapisane jako MP3. Pozostałe składniki innych autorów: [LICENCJE-SKLADNIKOW.txt](LICENCJE-SKLADNIKOW.txt).
