@@ -16,13 +16,17 @@ Program na Windows do nauki teorii muzyki i kształcenia słuchu, od pierwszych 
 - **Trening słuchu:** interwały, akordy, skale i dyktanda.
 - **Wystukiwanie rytmów:** także polirytmia 3 na 2 i 4 na 3.
 - **Egzaminy:** po każdym poziomie egzamin z każdego rozdziału. Na końcu widać, co już umiesz, a do czego wrócić.
+- **Postęp na widoku:** pasek całej drogi, pasek każdego poziomu i podsumowanie po każdej serii ćwiczeń.
 - **Powtórki:** program pamięta, co sprawia trudność, i do tego wraca.
+- **Dwie ściągi:** jazzowa i klasyczna, z kadencjami do posłuchania w wielu tonacjach.
 
 | Lekcja | Dyktando |
 |---|---|
 | ![Lekcja z nutami](zrzuty/lekcja.png) | ![Zapisywanie dyktanda](zrzuty/dyktando.png) |
 | **Mapa kursu** | **Ciemny motyw** |
 | ![Mapa kursu](zrzuty/kurs.png) | ![Menu w ciemnym motywie](zrzuty/menu-ciemne.png) |
+| **Po serii ćwiczeń** | |
+| ![Podsumowanie po serii ćwiczeń](zrzuty/brawo.png) | |
 
 ## Co jest za darmo
 
