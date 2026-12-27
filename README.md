@@ -10,8 +10,9 @@ Program na Windows do nauki teorii muzyki i kształcenia słuchu, od pierwszych 
 
 ## Co jest w środku
 
-- **Kurs:** 135 rozdziałów i 358 ćwiczeń, z nutami i dźwiękiem fortepianu.
-- **Dwie ścieżki:** wspólne podstawy, a potem jazz, klasyka albo jedno i drugie, po trzy poziomy.
+- **Kurs:** 155 rozdziałów i 397 ćwiczeń, z nutami i dźwiękiem fortepianu.
+- **Gram piosenki, wersja uproszczona:** 20 krótkich lekcji, tylko to, co potrzebne do gry na gitarze, klawiszach albo innym instrumencie. Akordy, bicie, zmiana tonacji, kapodaster, pierwsza solówka. Bez czytania nut z pięciolinii.
+- **Pełny kurs:** wspólne podstawy, a potem jazz, klasyka albo jedno i drugie, po trzy poziomy.
 - **Słownik:** każde pojęcie krótko i dokładniej, z odnośnikiem do lekcji.
 - **Trening słuchu:** interwały, akordy, skale i dyktanda.
 - **Wystukiwanie rytmów:** także polirytmia 3 na 2 i 4 na 3.
@@ -21,7 +22,7 @@ Program na Windows do nauki teorii muzyki i kształcenia słuchu, od pierwszych 
 - **Seria dni:** dni nauki pod rząd, z rekordem i grafikami, które rosną razem z serią.
 - **Postęp na widoku:** pasek całej drogi, pasek każdego poziomu i podsumowanie po każdej serii ćwiczeń.
 - **Powtórki:** program pamięta, co sprawia trudność, i do tego wraca.
-- **Dwie ściągi:** jazzowa i klasyczna, z kadencjami do posłuchania w wielu tonacjach.
+- **Trzy ściągi:** jazzowa, klasyczna i z chwytami na gitarę i klawisze.
 
 | Lekcja | Dyktando |
 |---|---|
@@ -30,12 +31,14 @@ Program na Windows do nauki teorii muzyki i kształcenia słuchu, od pierwszych 
 | ![Mapa kursu](zrzuty/kurs.png) | ![Menu w ciemnym motywie](zrzuty/menu-ciemne.png) |
 | **Po sesji dnia** | **Dyplom po egzaminie** |
 | ![Podsumowanie po sesji dnia](zrzuty/brawo.png) | ![Dyplom po zdanym egzaminie poziomu](zrzuty/dyplom.png) |
+| **Gram piosenki: chwyty** | **Gram piosenki: bicie** |
+| ![Chwyty na gitarze i klawiszach](zrzuty/piosenki-chwyty.png) | ![Wzory bicia ze strzałkami](zrzuty/piosenki-bicie.png) |
 
 ## Co jest za darmo
 
 **Pierwsze 5 lekcji** z ćwiczeniami i testem, próba słuchu i rytmu, sesja dnia, słownik i ściąga.
 
-**Całą resztę** (130 rozdziałów, dyktanda, trening słuchu i egzaminy) otwiera kod od właściciela programu. W programie wejdź w Ustawienia → „Kod do pełnej wersji”, skopiuj numer komputera i wyślij go właścicielowi po zapłaceniu. Kod, który dostaniesz, wklejasz raz i działa na tym jednym komputerze. Działa bez internetu i zostaje po aktualizacji.
+**Całą resztę** (150 rozdziałów, w tym ścieżkę „Gram piosenki”, dyktanda, trening słuchu i egzaminy) otwiera kod od właściciela programu. W programie wejdź w Ustawienia → „Kod do pełnej wersji”, skopiuj numer komputera i wyślij go właścicielowi po zapłaceniu. Kod, który dostaniesz, wklejasz raz i działa na tym jednym komputerze. Działa bez internetu i zostaje po aktualizacji.
 
 ## Jak zainstalować
 
